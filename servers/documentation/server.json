@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.getrecited/documentation",
+  "title": "GetRecited documentation",
+  "description": "Search and read GetRecited's public product, pricing, API and authentication docs. No key needed.",
+  "version": "1.1.0",
+  "websiteUrl": "https://getrecited.com/developers",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://getrecited.com/mcp/docs" }
+  ]
+}

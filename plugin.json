@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "getrecited",
+  "version": "0.1.0",
+  "description": "Official GetRecited documentation and scoped read API skills",
+  "homepage": "https://getrecited.com/developers",
+  "repository": "https://github.com/GetRecited/getrecited-mcp",
+  "keywords": ["getrecited", "ai-visibility", "brand-tracking", "mcp"]
+}

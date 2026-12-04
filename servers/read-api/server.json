@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.getrecited/read-api",
+  "title": "GetRecited read API",
+  "description": "Read a GetRecited workspace: tracked brands, AI visibility, scans, cited sources and reports.",
+  "version": "1.1.0",
+  "websiteUrl": "https://getrecited.com/developers",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://getrecited.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer followed by a GetRecited workspace API key (ctx_…) with read scopes",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
