@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "getrecited-docs": { "type": "http", "url": "https://getrecited.com/mcp/docs" }
+  }
+}

@@ -1,0 +1,6 @@
+---
+description: Working in the GetRecited agent kit or integrating with GetRecited's API and MCP servers
+alwaysApply: true
+---
+
+Follow [AGENTS.md](../../AGENTS.md). In short: answer GetRecited questions from https://getrecited.com/mcp/docs or the documents in https://getrecited.com/llms.txt and cite them; read workspace data only with a scoped `ctx_` key from the user's secret store, never from chat; every tool is read-only; on 429 wait `Retry-After`.
