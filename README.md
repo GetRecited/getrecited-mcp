@@ -29,6 +29,17 @@ An administrator creates a key in the GetRecited dashboard under Settings → De
 }
 ```
 
+A client that starts servers over stdio can run the [`getrecited-mcp`](https://www.npmjs.com/package/getrecited-mcp) npm package instead, which forwards to the same hosted servers:
+
+```json
+{
+  "mcpServers": {
+    "getrecited": { "command": "npx", "args": ["-y", "getrecited-mcp"], "env": { "GETRECITED_API_KEY": "ctx_…" } },
+    "getrecited-docs": { "command": "npx", "args": ["-y", "getrecited-mcp", "docs"] }
+  }
+}
+```
+
 The file and the field names differ between clients; every client needs the address and, for the read API, the header. In Claude Code:
 
 ```sh
@@ -68,9 +79,13 @@ The same files are served at `https://getrecited.com/skills/<name>/SKILL.md` and
 - [GetRecited agent guide](https://getrecited.com/agents): what an agent may do with and without a key
 - [llms.txt](https://getrecited.com/llms.txt) and the [OpenAPI document](https://getrecited.com/openapi.json)
 
+## Agent configuration
+
+`AGENTS.md` is the single source of instructions for coding agents. `CLAUDE.md`, `.cursor/rules/`, `.windsurf/rules/` and `.github/copilot-instructions.md` point Claude Code, Cursor, Windsurf and GitHub Copilot at it, and `.mcp.json` connects Claude Code to the documentation server when this repository is opened.
+
 ## What is not here
 
-The GetRecited application, its SDKs and its command-line client are not in this repository.
+The GetRecited application, its SDKs (`@getrecited/sdk` on npm, `getrecited` on PyPI), its command-line client and the `getrecited-mcp` npm package are not in this repository.
 
 ## Licence
 

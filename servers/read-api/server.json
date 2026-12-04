@@ -18,5 +18,24 @@
         }
       ]
     }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "getrecited-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "GETRECITED_API_KEY",
+          "description": "A GetRecited workspace API key (ctx_…) with read scopes",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
   ]
 }
